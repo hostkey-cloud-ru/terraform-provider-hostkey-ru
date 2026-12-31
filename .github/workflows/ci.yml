@@ -39,7 +39,7 @@ jobs:
       # (e.g. via `gh api repos/golangci/golangci-lint-action/git/refs/tags/v9`)
       # as a follow-up.
       - name: golangci-lint
-        uses: golangci/golangci-lint-action@v9
+        uses: golangci/golangci-lint-action@v10
         with:
           version: latest
 
